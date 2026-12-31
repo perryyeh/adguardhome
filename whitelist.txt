@@ -8,3 +8,5 @@
 @@||analytics.google.com^
 ! Google Marketing Platform
 @@||marketingplatform.google.com^
+! Google Tag Manager
+@@||www.googletagmanager.com^

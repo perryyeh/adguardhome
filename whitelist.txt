@@ -4,3 +4,5 @@
 @@||log.snssdk.com^
 ! Taobao mobile click links
 @@||mclick.simba.taobao.com^|
+! Google Analytics console
+@@||analytics.google.com^

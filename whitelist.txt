@@ -10,3 +10,5 @@
 @@||marketingplatform.google.com^
 ! Google Tag Manager
 @@||www.googletagmanager.com^
+! Google Analytics collection
+@@||google-analytics.com^

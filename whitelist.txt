@@ -6,3 +6,5 @@
 @@||mclick.simba.taobao.com^|
 ! Google Analytics console
 @@||analytics.google.com^
+! Google Marketing Platform
+@@||marketingplatform.google.com^
